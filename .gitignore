@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Streamlit secrets (contains API key - DO NOT upload to GitHub)
+.streamlit/secrets.toml
+
+# SQLite database (local data)
+*.db
+pollution_reports.db
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
